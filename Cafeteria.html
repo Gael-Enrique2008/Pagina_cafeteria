@@ -1,0 +1,100 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cafetería</title>
+    <link rel="stylesheet" href="Cafeteria.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="logo">
+            <img src="https://www.pngplay.com/wp-content/uploads/7/Cafe-Logo-PNG-Photo.png" alt="Logo Cafetería">
+        </div>
+
+        <nav class="nav">
+            <a href="#inicio">Inicio</a>
+            <a href="#productos">Productos</a>
+            <a href="#nosotros">Nosotros</a>
+            <a href="#contacto">Contacto</a>
+        </nav>
+
+        <div class="menu-toggle">☰</div>
+    </header>
+
+    <section id="inicio" class="hero">
+        <div class="hero-img"></div>
+        <h1>Bienvenido a la Cafetería</h1>
+        <button>Ver menú</button>
+    </section>
+
+    <section id="productos" class="productos">
+        <h2>Productos</h2>
+        <div class="productos-container">
+
+            <div class="producto">
+                <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93" alt="Café Espresso">
+                <h3>Café Espresso</h3>
+                <p>$40 MXN</p>
+            </div>
+
+            <div class="producto">
+                <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085" alt="Cappuccino">
+                <h3>Cappuccino</h3>
+                <p>$55 MXN</p>
+            </div>
+
+            <div class="producto">
+                <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348" alt="Latte">
+                <h3>Latte</h3>
+                <p>$50 MXN</p>
+            </div>
+
+            <div class="producto">
+                <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735" alt="Frappé">
+                <h3>Frappé</h3>
+                <p>$65 MXN</p>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="nosotros" class="nosotros">
+        <h2>Nosotros</h2>
+        <div class="nosotros-content">
+            <div class="nosotros-img"></div>
+            <p>
+                Somos una cafetería apasionada por el buen café.
+                Ofrecemos bebidas de calidad con un ambiente cómodo y moderno.
+                Superamos por mucho a la competencia (cafe del B y L) con nuestro sabor único y atención personalizada.
+            </p>
+        </div>
+    </section>
+
+    <section id="contacto" class="contacto">
+        <h2>Contacto</h2>
+        <div class="contacto-container">
+            <div class="mapa"></div>
+
+            <div class="formulario">
+                <input type="text" placeholder="Nombre">
+                <input type="email" placeholder="Correo">
+                <textarea placeholder="Mensaje"></textarea>
+                <button onclick="enviar()">Enviar</button>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <p>© 2026 Cafetería</p>
+        <div class="redes">
+            <span>📘</span>
+            <span>📸</span>
+        </div>
+    </footer>
+
+    <script src="Cafeteria.js"></script>
+
+</body>
+</html>

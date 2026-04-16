@@ -1,0 +1,240 @@
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background-color: #F5E6D3;
+    color: #3E2723;
+}
+
+.header {
+    background-color: #3E2723;
+    color: white;
+    padding: 15px 20px;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.nav a {
+    color: #F5E6D3;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+    .nav a:hover {
+        color: #C89B7B;
+    }
+
+.menu-toggle {
+    font-size: 1.5rem;
+    color: white;
+}
+
+.hero {
+    text-align: center;
+    padding: 30px 20px;
+}
+
+.hero-img {
+    width: 100%;
+    height: 220px;
+    background: url('https://images.unsplash.com/photo-1509042239860-f550ce710b93') center/cover;
+    border-radius: 15px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-weight: bold;
+}
+
+.hero button {
+    background-color: #6F4E37;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 25px;
+    transition: 0.3s;
+}
+
+    .hero button:hover {
+        background-color: #3E2723;
+    }
+
+.productos {
+    padding: 30px 20px;
+}
+
+    .productos h2 {
+        margin-bottom: 20px;
+    }
+
+.productos-container {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.producto {
+    background-color: #FFF8F0;
+    padding: 20px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+    .producto:hover {
+        transform: translateY(-5px);
+    }
+
+.nosotros {
+    padding: 30px 20px;
+}
+
+.nosotros-content {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.nosotros-img {
+    width: 100%;
+    height: 200px;
+    background: url('https://images.unsplash.com/photo-1521017432531-fbd92d768814') center/cover;
+    border-radius: 15px;
+}
+
+.contacto {
+    padding: 30px 20px;
+}
+
+.contacto-container {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.mapa {
+    width: 100%;
+    height: 220px;
+    background: url('https://maps.gstatic.com/tactile/basepage/pegman_sherlock.png') center/cover;
+    border-radius: 15px;
+}
+
+.formulario input,
+.formulario textarea {
+    width: 100%;
+    margin-bottom: 10px;
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px solid #D7CCC8;
+}
+
+.footer {
+    background-color: #3E2723;
+    color: #F5E6D3;
+    text-align: center;
+    padding: 20px;
+}
+
+@media (min-width: 768px) {
+    .productos-container {
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+
+    .producto {
+        width: 48%;
+    }
+
+    .nosotros-content {
+        flex-direction: row;
+        align-items: center;
+    }
+
+    .nosotros-img {
+        width: 50%;
+    }
+
+    .contacto-container {
+        flex-direction: row;
+    }
+
+    .mapa,
+    .formulario {
+        width: 50%;
+    }
+
+    .hero-img {
+        height: 280px;
+    }
+}
+
+@media (min-width: 992px) {
+    .productos-container {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 20px;
+    }
+
+    .producto {
+        width: 100%;
+    }
+
+    .nosotros-content {
+        display: grid;
+        grid-template-columns: 1fr 2fr;
+    }
+
+    .contacto-container {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .hero-img {
+        height: 400px;
+    }
+    .producto img {
+        width: 100%;
+        height: 150px;
+        object-fit: cover;
+        border-radius: 10px;
+        margin-bottom: 10px;
+    }
+
+    .producto h3 {
+        margin: 10px 0 5px;
+    }
+
+    .producto p {
+        color: #6F4E37;
+        font-weight: bold;
+    }
+    .nav {
+        display: none;
+        flex-direction: column;
+        gap: 10px;
+        margin-top: 10px;
+    }
+
+        .nav.active {
+            display: flex;
+        }
+
+    @media (min-width: 768px) {
+        .nav {
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .menu-toggle {
+            display: none;
+        }
+    }
+    .logo img {
+        height: 50px;
+    }
+}
